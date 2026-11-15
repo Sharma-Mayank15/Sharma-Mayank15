@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,45:3a1a0c,100:ff6b2c&height=220&section=header&text=Mayank%20Sharma&fontSize=58&fontColor=ededef&fontAlignY=34&desc=AI%20%26%20Software%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20LLMs%20%26%20RAG%20%C2%B7%20Deep%20RL&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Mayank Sharma, AI and Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,45:3a1a0c,100:ff6b2c&height=220&section=header&text=Mayank%20Sharma&fontSize=58&fontColor=ededef&fontAlignY=34&desc=AI%20and%20Software%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20LLMs%20and%20RAG%20%C2%B7%20Deep%20RL&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Mayank Sharma, AI and Software Engineer" />
 
 <p align="center">
   <a href="https://mayank-developer-portfolio.vercel.app">
