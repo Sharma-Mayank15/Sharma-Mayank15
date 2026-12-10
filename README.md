@@ -1,13 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,45:3a1a0c,100:ff6b2c&height=220&section=header&text=Mayank%20Sharma&fontSize=58&fontColor=ededef&fontAlignY=34&desc=AI%20and%20Software%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20LLMs%20and%20RAG%20%C2%B7%20Deep%20RL&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Mayank Sharma, AI and Software Engineer" />
 
 <p align="center">
-  <a href="https://mayank-developer-portfolio.vercel.app">
+  <a href="https://mayanksharma.is-a.dev">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2600&pause=900&color=FF6B2C&center=true&vCenter=true&width=760&height=40&lines=I+build+AI+systems+that+actually+ship.;Computer+vision+at+the+edge+with+YOLO+and+ONNX.;RAG+and+LLM+apps+with+LangChain.;Deep+reinforcement+learning+agents.;And+the+real-time+React+products+around+them." alt="I build AI systems that actually ship" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://mayank-developer-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6b2c?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mayanksharma.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-ff6b2c?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mayank-sharma15/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mayankaryan309@gmail.com"><img src="https://img.shields.io/badge/Email-16181d?style=for-the-badge&logo=gmail&logoColor=ff6b2c" alt="Email" /></a>
   <a href="https://leetcode.com/u/Mayank_1511/"><img src="https://img.shields.io/badge/LeetCode-16181d?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
@@ -49,11 +49,11 @@ I build applied-AI systems end to end. I train and evaluate the model, wrap it i
 </td>
 <td width="38%" align="center" valign="top">
 
-<a href="https://mayank-developer-portfolio.vercel.app/#about">
-  <img width="250" src="https://mayank-developer-portfolio.vercel.app/warrior.svg" alt="Spartan warrior from my portfolio" />
+<a href="https://mayanksharma.is-a.dev/#about">
+  <img width="250" src="https://mayanksharma.is-a.dev/warrior.svg" alt="Spartan warrior from my portfolio" />
 </a>
 
-<sub>This warrior guards my portfolio.<br/><a href="https://mayank-developer-portfolio.vercel.app/#about">Click it there</a> to see who is behind the helmet.</sub>
+<sub>This warrior guards my portfolio.<br/><a href="https://mayanksharma.is-a.dev/#about">Click it there</a> to see who is behind the helmet.</sub>
 
 </td>
 </tr>
@@ -166,7 +166,7 @@ flowchart LR
 
 </details>
 
-> Each project has a scroll-through, layer-by-layer breakdown on **[my portfolio](https://mayank-developer-portfolio.vercel.app/#work)**.
+> Each project has a scroll-through, layer-by-layer breakdown on **[my portfolio](https://mayanksharma.is-a.dev/#work)**.
 
 ## 💼 Shipping at work
 
@@ -299,7 +299,7 @@ If something here was useful, a project, an idea or a line of code, you can buy 
 Open to AI engineering roles, products that need applied AI shipped end to end, and good technical conversations.
 
 <p align="center">
-  <a href="https://mayank-developer-portfolio.vercel.app/#contact"><img src="https://img.shields.io/badge/Send_me_a_message-ff6b2c?style=for-the-badge" alt="Send me a message" /></a>
+  <a href="https://mayanksharma.is-a.dev/#contact"><img src="https://img.shields.io/badge/Send_me_a_message-ff6b2c?style=for-the-badge" alt="Send me a message" /></a>
   <a href="https://www.linkedin.com/in/mayank-sharma15/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mayankaryan309@gmail.com"><img src="https://img.shields.io/badge/mayankaryan309@gmail.com-16181d?style=for-the-badge&logo=gmail&logoColor=ff6b2c" alt="Email" /></a>
 </p>
